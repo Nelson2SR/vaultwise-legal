@@ -1,0 +1,21 @@
+# Jekyll config for the VaultWise legal pages.
+# Cayman is GitHub's default github-pages theme — clean, readable on
+# mobile, no plugin dance. Anything fancier would require a
+# `.github/workflows/jekyll.yml` build; this configuration deploys
+# entirely via Pages' built-in builder.
+
+title: VaultWise
+description: Privacy Policy, Terms of Service, and Support for VaultWise Pro
+theme: jekyll-theme-cayman
+
+# Permalink style — file-name based, but explicit per-file via the
+# front matter in privacy.md / terms.md / support.md keeps the URLs
+# stable even if filenames are renamed later.
+permalink: /:path/
+
+# Don't try to render the README in the published site.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
